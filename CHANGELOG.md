@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.7.1] - 2026-12-08
+
+### Added
+
+- Add `_experimental-integral-floats` feature to decode integers into floats and encode integral floats as integers.
+
 ## [0.7.0] - 2026-08-03
 
 ### Changed
@@ -13,4 +19,5 @@
 
 - **Breaking:** the `codec` feature was removed, the `Codec` trait is now implemented by default. If you've used that feature, just remove the usage.
 
+[0.7.1]: https://github.com/ipld/serde_ipld_dagcbor/compare/v0.7.0...v0.7.1
 [0.7.0]: https://github.com/ipld/serde_ipld_dagcbor/compare/v0.6.4...v0.7.0
